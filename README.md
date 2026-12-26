@@ -52,7 +52,15 @@ BDD100K (Berkeley DeepDrive)
 2. Install the required dependencies.
 3. Load the trained YOLOv8 model weights.
 4. Provide an input image or video.
-5. Run the detection and tracking cells.
+5. Run the detection and tracking cells.  
+
+## Project Results
+
+### Vehicle Detection
+![Vehicle Detection](results/vehicle_detection.png)
+
+### Vehicle Distribution Analysis
+![Vehicle Distribution](results/vehicle_distribution.png)
 6. View the vehicle counts and visualizations.
 
 ## Author
