@@ -66,3 +66,14 @@ BDD100K (Berkeley DeepDrive)
 ## Author
 
 Siddhi Varadkar
+
+## Author
+
+**Name:** Your Full Name  
+**GitHub:** [siddhivaradkar](https://github.com/siddhivaradkar)
+
+## Contact
+
+**siddhivaradkar08@gmail.com** Your Email Address  
+**9307168806** Your Phone Number
+
